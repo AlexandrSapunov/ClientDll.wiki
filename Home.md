@@ -1,5 +1,7 @@
 Welcome to the ClientDll wiki!
-Class Chat
+
+  Class Chat
+
 Bool Connect()
 This place is Connect with Server(Open Socket, Start thread and Timer(ping))
 
